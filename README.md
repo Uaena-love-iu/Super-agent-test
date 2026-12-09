@@ -1,3 +1,27 @@
 # Super-agent-test
 
-Test repository for dsh-superagent.
+本仓库是 **dsh-superagent** 的测试仓库，用于验证其面向 GitHub 的自动化能力。
+
+## 用途
+
+- 验证 dsh-superagent 读取 Issue、创建分支、提交 Pull Request 的完整流程。
+- 为代码评审、CI 检查和人工确认等环节提供安全的演练环境。
+- 保留示例变更，作为后续回归验证的参考。
+
+## 使用方式
+
+1. 在 Issue 中描述希望完成的测试任务。
+2. 由 dsh-superagent 基于 Issue 创建分支并提交 Pull Request。
+3. 在 PR 中完成评审，确认自动化流程的结果。
+
+## 说明
+
+- 仓库内容仅用于测试，不包含生产代码。
+- 请勿在此仓库提交密钥、凭据或任何敏感信息。
+- 测试产生的分支和 PR 可以随时关闭或删除。
+
+## 目录结构
+
+| 路径 | 说明 |
+| --- | --- |
+| `README.md` | 本文件，介绍仓库用途 |
